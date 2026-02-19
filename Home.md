@@ -6,6 +6,6 @@ El propósito de este proyecto es desarrollar una aplicación web que automatice
 
 | Integrantes| Correo | Rol |
 |------|-----|----|
-| Integrante 1 | correo1@ucentral.edu.co | Desarrollador |
-| Integrante 2 | correo2@ucentral.edu.co| Desarrollador |
+| Lady Carolina Duque Delgado | lduqued@ucentral.edu.co | Desarrollador |
+| Cristopher Soto Viloira | csotov@ucentral.edu.co| Desarrollador |
 | Vinni |vinni9@gmail.com | Asesor |
