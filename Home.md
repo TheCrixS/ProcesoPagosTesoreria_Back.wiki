@@ -8,4 +8,4 @@ El propósito de este proyecto es desarrollar una aplicación web que automatice
 |------|-----|----|
 | Lady Carolina Duque Delgado | lduqued@ucentral.edu.co | Desarrollador |
 | Cristopher Soto Viloira | csotov@ucentral.edu.co| Desarrollador |
-| Vinni |vinni9@gmail.com | Asesor |
+| Giovanny Alexander Briceño Riveros |vinni9@gmail.com | Asesor |
