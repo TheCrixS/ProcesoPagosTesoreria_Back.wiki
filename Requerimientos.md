@@ -3,7 +3,7 @@
 ***
 |Ingeniero de RQ| Usuario Funcional | Revisado | Fecha |
 |-|-|-|-|
-|Elsa Patero|Eldoc Thor|||
+|Lady Carolina Duque Delgado|Cristopher Soto Viloria|||
 
 
 
