@@ -21,3 +21,14 @@ Requerimientos Funcionales (RF)
 |RF10| El sistema debe permitir consultar el estado de las solicitudes registradas. |
 |RF11| El sistema debe generar un reporte que muestre la cantidad de solicitudes rechazadas clasificadas por causa (datos incompletos, fondos insuficientes, duplicidad y error bancario). |
 |RF12| El sistema debe permitir autenticación de usuarios según su rol. |
+
+
+Requerimientos No Funcionales (RF)
+| Nro. | Descripción |
+|-|-|
+|RNF01| El sistema debe ser accesible mediante navegador web. |
+|RNF02| El sistema debe implementar control de acceso basado en roles. |
+|RNF03| El sistema debe garantizar la integridad y consistencia de los datos almacenados. |
+|RNF04| El sistema debe responder en un tiempo menor a 3 segundos en operaciones normales. |
+|RNF05| El proyecto debe gestionarse mediante control de versiones en GitHub. |
+|RNF06| El sistema debe permitir generar reportes básicos de forma clara y comprensible para el usuario. |
