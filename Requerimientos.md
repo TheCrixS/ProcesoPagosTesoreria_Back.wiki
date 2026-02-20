@@ -23,7 +23,7 @@ Requerimientos Funcionales (RF)
 |RF12| El sistema debe permitir autenticación de usuarios según su rol. |
 
 
-Requerimientos No Funcionales (RF)
+Requerimientos No Funcionales (RNF)
 | Nro. | Descripción |
 |-|-|
 |RNF01| El sistema debe ser accesible mediante navegador web. |
