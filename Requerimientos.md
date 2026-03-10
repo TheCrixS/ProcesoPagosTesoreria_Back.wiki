@@ -10,13 +10,13 @@ Requerimientos Funcionales (RF)
 | Nro. | Descripción |
 |-|-|
 |RF01| El sistema debe permitir al administrador crear, modificar, activar o desactivar usuarios que tendrán acceso a la aplicación. Para cada usuario se debe registrar como mínimo la siguiente información: Nombre del usuario, Correo electrónico, Nombre de usuario (login), Contraseña, Rol o nivel de permisos dentro del sistema. |
-|RF02| El sistema debe restringir el acceso a las funcionalidades de acuerdo con el rol del usuario.Los roles iniciales del sistema serán: |
-|| Solicitante: puede registrar solicitudes de pago. |
-|| Contabilidad: es responsable de revisar que los impuestos y retenciones asociados a la solicitud de pago sean correctos antes de continuar con el proceso de aprobación |
-|| Aprobador Nivel 1: puede revisar y aprobar o rechazar solicitudes dentro de su nivel. |
-|| Aprobador Nivel 2: puede aprobar o rechazar solicitudes que requieran un segundo nivel de autorización. |
-|| Tesorería: puede validar fondos y ejecutar pagos. |
-|| Administrador: puede gestionar usuarios y configuraciones del sistema. |
+|RF02| El sistema debe restringir el acceso a las funcionalidades de acuerdo con el rol del usuario. Los roles iniciales del sistema serán: 
+Solicitante: puede registrar solicitudes de pago.
+Contabilidad: es responsable de revisar que los impuestos y retenciones asociados a la solicitud de pago sean correctos antes de continuar con el proceso de aprobación
+ Aprobador Nivel 1: puede revisar y aprobar o rechazar solicitudes dentro de su nivel.
+ Aprobador Nivel 2: puede aprobar o rechazar solicitudes que requieran un segundo nivel de autorización.
+Tesorería: puede validar fondos y ejecutar pagos.
+Administrador: puede gestionar usuarios y configuraciones del sistema. |
 |RF03| El sistema debe permitir a los usuarios autenticarse mediante un nombre de usuario y contraseña para acceder a las funcionalidades del sistema. El acceso a las funcionalidades estará determinado por el rol asignado al usuario. |
 |RF04| El sistema debe permitir a un usuario solicitante registrar una solicitud de pago ingresando la siguiente información obligatoria: Beneficiario o Tercero (cliente, proveedor o empleado), Número de documento del tercero, Nombre o Razón Social del tercero, monto a pagar, Concepto de pago (anticipo orden de compra, pago factura de proveedor, nómina, viático, liquidación de contrato entre otros), Número de cuenta, Tipo de Cuenta, Nombre del banco. El sistema debe validar que todos los campos de la solicitud estén completos antes de permitir su registro. |
 |RF05| En el caso de que el concepto de pago sea anticipo orden de compra, el sistema debe validar el número de la orden de compra y el porcentaje del a pagar anticipadamente. El sistema debe registrar el valor del anticipo asociado a la orden de compra para que posteriormente pueda ser descontado en el pago de la factura correspondiente. |
