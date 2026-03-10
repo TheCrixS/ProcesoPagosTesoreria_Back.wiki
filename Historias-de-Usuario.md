@@ -10,19 +10,20 @@ Código| Nombre |  PU | Prioridad|Responsable |
 | [[HU08]] | Aprobar solicitud de pago nivel 1 | M | Alta | @ |
 | [[HU09]] | Aprobar solicitud de pago nivel 2 | M | Alta | @ |
 | [[HU10]] | Calcular impuestos de factura | L | Alta | @ |
-| HU11 | Revisión de impuestos | M | Alta | @ |
-| HU12 | Configuración de impuestos | M | Media | @ |
-| HU13 | Cruce de anticipos | M | Alta | @ |
-| HU14 | Validación de saldo de OC | S | Alta | @ |
-| HU15 | Validación de fondos | S | Alta | @ |
-| HU16 | Detección de solicitudes duplicadas | M | Media | @ |
-| HU17 | Gestión de estados | M | Alta | @ |
-| HU18 | Registro de causa de rechazo | S | Media | @ |
-| HU19 | Consulta de solicitudes | S | Alta | @ |
-| HU20 | Visualización de trazabilidad | S | Media | @ |
-| HU21 | Reporte de solicitudes rechazadas | M | Media | @ |
-| HU22 | Historial de acciones | M | Alta | @ |
-| HU23 | Notificación de cambios de estado | M | Media | @ |
+|[[ HU11 ]]| Revisión de impuestos por contabilidad | M | Alta | @ |
+|[[ HU12 ]]| Configuración de impuestos | M | Media | @ |
+|[[ HU13 ]]| Cruce de anticipos con factura | M | Alta | @ |
+|[[ HU14 ]]| Validar saldo de orden de compra | S | Alta | @ |
+|[[ HU15 ]]| Validar disponibilidad de fondos | S | Alta | @ |
+|[[ HU16 ]]| Detectar solicitudes duplicadas | M | Media | @ |
+|[[ HU17 ]]| Visualizar estados de la solicitud | M | Alta | @ |
+|[[ HU18 ]]| Registrar motivo de rechazo | S | Media | @ |
+|[[ HU19 ]]| Consultar solicitudes de pago | S | Alta | @ |
+|[[ HU20 ]]| Visualizar trazabilidad de la solicitud | S | Media | @ |
+|[[ HU21 ]]| Generar reporte de solicitudes rechazadas | M | Media | @ |
+|[[ HU22 ]]| Consultar historial de acciones de la solicitud | M | Alta | @ |
+|[[ HU23 ]]| Notificar cambios de estado de la solicitud | M | Media | @ |
+
 
 PU= Talla de camisetas
 Las historias de usuario fueron estimadas utilizando un esquema de tallas (S, M, L), que permite estimar de manera relativa el esfuerzo requerido para su desarrollo.
