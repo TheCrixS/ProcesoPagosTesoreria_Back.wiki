@@ -3,9 +3,9 @@ Código| Nombre |  PU | Prioridad|Responsable |
 | [[HU01]] | Gestión de usuarios | L | Alta | @ |
 | [[HU02]] | Asignación de roles a usuarios | M | Alta | @ |
 | [[HU03]] | Autenticación de usuarios | S | Alta | @ |
-| HU04 | Registro de solicitud de pago | L | Alta | @ |
-| HU05 | Validar datos obligatorios de la solicitud de pago | S | Alta | @ |
-| HU06 | Registro de anticipo de OC | M | Media | @ |
+| [[HU04]] | Registro de solicitud de pago | L | Alta | @ |
+| [[HU05]] | Validar datos obligatorios de la solicitud de pago | S | Alta | @ |
+| [[HU06]] | Registro de anticipo de orden de compra | M | Media | @ |
 | HU07 | Clasificación automática de aprobación | S | Alta | @ |
 | HU08 | Aprobación nivel 1 | M | Alta | @ |
 | HU09 | Aprobación nivel 2 | M | Alta | @ |
