@@ -1,7 +1,7 @@
 Código| Nombre |  PU | Prioridad|Responsable | 
 |-------------------------|--------|-------|-|----|
 | [[HU01]] | Gestión de usuarios | L | Alta | @ |
-| HU02 | Asignación de roles a usurios | M | Alta | @ |
+| HU02 | Asignación de roles a usuarios | M | Alta | @ |
 | HU03 | Autenticación de usuarios | S | Alta | @ |
 | HU04 | Registro de solicitud de pago | L | Alta | @ |
 | HU05 | Validación de datos obligatorios | S | Alta | @ |
