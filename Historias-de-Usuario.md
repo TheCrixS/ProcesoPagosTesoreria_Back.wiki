@@ -7,9 +7,9 @@ Código| Nombre |  PU | Prioridad|Responsable |
 | [[HU05]] | Validar datos obligatorios de la solicitud de pago | S | Alta | @ |
 | [[HU06]] | Registro de anticipo de orden de compra | M | Media | @ |
 | [[HU07]] | Clasificar solicitud por nivel de aprobación | S | Alta | @ |
-| HU08 | Aprobación nivel 1 | M | Alta | @ |
-| HU09 | Aprobación nivel 2 | M | Alta | @ |
-| HU10 | Cálculo automático de impuestos | L | Alta | @ |
+| [[HU08]] | Aprobar solicitud de pago nivel 1 | M | Alta | @ |
+| [[HU09]] | Aprobar solicitud de pago nivel 2 | M | Alta | @ |
+| [[HU10]] | Calcular impuestos de factura | L | Alta | @ |
 | HU11 | Revisión de impuestos | M | Alta | @ |
 | HU12 | Configuración de impuestos | M | Media | @ |
 | HU13 | Cruce de anticipos | M | Alta | @ |
