@@ -25,3 +25,8 @@ Código| Nombre |  PU | Prioridad|Responsable |
 | HU23 | Notificación de cambios de estado | M | Media | @ |
 
 PU= Talla de camisetas
+Las historias de usuario fueron estimadas utilizando un esquema de tallas (S, M, L), que permite estimar de manera relativa el esfuerzo requerido para su desarrollo.
+S (Small): funcionalidad simple de implementar.
+M (Medium): funcionalidad de complejidad media.
+L (Large): funcionalidad que requiere mayor esfuerzo o múltiples componentes del sistema.
+
