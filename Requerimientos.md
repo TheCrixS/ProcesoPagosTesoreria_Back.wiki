@@ -39,3 +39,4 @@ Requerimientos No Funcionales (RNF)
 |RNF04| Las operaciones normales (registro, consulta, aprobación) deben ejecutarse en menos de 3 segundos para garantizar una experiencia de usuario fluida. Esto implica optimización en consultas y procesos internos.|
 |RNF05| El desarrollo debe gestionarse mediante control de versiones en GitHub, lo que asegura trazabilidad, colaboración y control de cambios en el código. |
 |RNF06| Los reportes generados deben ser fáciles de interpretar por los usuarios, con gráficos o tablas que resuman la información de manera visual y comprensible. |
+|RNF07| Las contraseñas de los usuarios deben almacenarse de forma cifrada en la base de datos para garantizar la seguridad de la información. |
