@@ -23,3 +23,5 @@ Código| Nombre |  PU | Prioridad|Responsable |
 | HU21 | Reporte de solicitudes rechazadas | M | Media | @ |
 | HU22 | Historial de acciones | M | Alta | @ |
 | HU23 | Notificación de cambios de estado | M | Media | @ |
+
+PU= Talla de camisetas
