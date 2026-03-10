@@ -1,3 +1,6 @@
+### LISTADO DE HISTORIAS DE USUARIO 
+
+***
 | Nro. | Nombre | Descripción | Requerimiento | Responsable | Prioridad |
 |-|-|-|-|-|-|
 | HU01 | Gestión de usuarios | Como administrador quiero crear, modificar o desactivar usuarios para controlar quién accede al sistema | RF01 | Administrador | Alta |
