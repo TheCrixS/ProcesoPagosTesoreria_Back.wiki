@@ -1,4 +1,4 @@
-|| Nro. | Nombre | Descripción | Requerimiento | Responsable | Prioridad |
+| Nro. | Nombre | Descripción | Requerimiento | Responsable | Prioridad |
 | HU01 | Gestión de usuarios | Como administrador quiero crear, modificar o desactivar usuarios para controlar quién accede al sistema | RF01 | Administrador | Alta |
 | HU02 | Asignación de roles | Como administrador quiero asignar roles a los usuarios para controlar sus permisos dentro del sistema | RF01, RF02 | Administrador | Alta |
 | HU03 | Autenticación de usuarios | Como usuario quiero iniciar sesión con usuario y contraseña para acceder al sistema de forma segura | RF03 | Usuario | Alta |
