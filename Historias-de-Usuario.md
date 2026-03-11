@@ -1,17 +1,17 @@
 Código| Nombre |  PU | Prioridad|Responsable | 
 |-------------------------|--------|-------|-|----|
-| [[HU01]] | Gestión de usuarios | L | Alta | @ |
-| [[HU02]] | Asignación de roles a usuarios | M | Alta | @ |
-| [[HU03]] | Autenticación de usuarios | S | Alta | @ |
-| [[HU04]] | Registro de solicitud de pago | L | Alta | @ |
-| [[HU05]] | Validar datos obligatorios de la solicitud de pago | S | Alta | @ |
-| [[HU06]] | Registro de anticipo de orden de compra | M | Media | @ |
-| [[HU07]] | Clasificar solicitud por nivel de aprobación | S | Alta | @ |
-| [[HU08]] | Aprobar solicitud de pago nivel 1 | M | Alta | @ |
-| [[HU09]] | Aprobar solicitud de pago nivel 2 | M | Alta | @ |
-| [[HU10]] | Calcular impuestos de factura | L | Alta | @ |
-|[[ HU11 ]]| Revisión de impuestos por contabilidad | M | Alta | @ |
-|[[ HU12 ]]| Configuración de impuestos | M | Media | @ |
+| [[HU01]] | Gestión de usuarios | L | Alta | Cristopher Soto Viloria |
+| [[HU02]] | Asignación de roles a usuarios | M | Alta | Cristopher Soto Viloria|
+| [[HU03]] | Autenticación de usuarios | S | Alta | Cristopher Soto Viloria |
+| [[HU04]] | Registro de solicitud de pago | L | Alta | Cristopher Soto Viloria |
+| [[HU05]] | Validar datos obligatorios de la solicitud de pago | S | Alta | Cristopher Soto Viloria |
+| [[HU06]] | Registro de anticipo de orden de compra | M | Media |Cristopher Soto Viloria |
+| [[HU07]] | Clasificar solicitud por nivel de aprobación | S | Alta | Cristopher Soto Viloria |
+| [[HU08]] | Aprobar solicitud de pago nivel 1 | M | Alta | Cristopher Soto Viloria |
+| [[HU09]] | Aprobar solicitud de pago nivel 2 | M | Alta | Cristopher Soto Viloria |
+| [[HU10]] | Calcular impuestos de factura | L | Alta | Cristopher Soto Viloria |
+|[[ HU11 ]]| Revisión de impuestos por contabilidad | M | Alta | Cristopher Soto Viloria |
+|[[ HU12 ]]| Configuración de impuestos | M | Media | Cristopher Soto Viloria |
 |[[ HU13 ]]| Cruce de anticipos con factura | M | Alta | @ |
 |[[ HU14 ]]| Validar saldo de orden de compra | S | Alta | @ |
 |[[ HU15 ]]| Validar disponibilidad de fondos | S | Alta | @ |
