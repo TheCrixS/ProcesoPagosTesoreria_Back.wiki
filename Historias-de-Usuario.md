@@ -12,17 +12,17 @@ Código| Nombre |  PU | Prioridad|Responsable |
 | [[HU10]] | Calcular impuestos de factura | L | Alta | Cristopher Soto Viloria |
 |[[ HU11 ]]| Revisión de impuestos por contabilidad | M | Alta | Cristopher Soto Viloria |
 |[[ HU12 ]]| Configuración de impuestos | M | Media | Cristopher Soto Viloria |
-|[[ HU13 ]]| Cruce de anticipos con factura | M | Alta | @ |
-|[[ HU14 ]]| Validar saldo de orden de compra | S | Alta | @ |
-|[[ HU15 ]]| Validar disponibilidad de fondos | S | Alta | @ |
-|[[ HU16 ]]| Detectar solicitudes duplicadas | M | Media | @ |
-|[[ HU17 ]]| Visualizar estados de la solicitud | M | Alta | @ |
-|[[ HU18 ]]| Registrar motivo de rechazo | S | Media | @ |
-|[[ HU19 ]]| Consultar solicitudes de pago | S | Alta | @ |
-|[[ HU20 ]]| Visualizar trazabilidad de la solicitud | S | Media | @ |
-|[[ HU21 ]]| Generar reporte de solicitudes rechazadas | M | Media | @ |
-|[[ HU22 ]]| Consultar historial de acciones de la solicitud | M | Alta | @ |
-|[[ HU23 ]]| Notificar cambios de estado de la solicitud | M | Media | @ |
+|[[ HU13 ]]| Cruce de anticipos con factura | M | Alta | Lady Carolina Duque Delgado |
+|[[ HU14 ]]| Validar saldo de orden de compra | S | Alta | Lady Carolina Duque Delgado |
+|[[ HU15 ]]| Validar disponibilidad de fondos | S | Alta | Lady Carolina Duque Delgado |
+|[[ HU16 ]]| Detectar solicitudes duplicadas | M | Media | Lady Carolina Duque Delgado |
+|[[ HU17 ]]| Visualizar estados de la solicitud | M | Alta | Lady Carolina Duque Delgado |
+|[[ HU18 ]]| Registrar motivo de rechazo | S | Media | Lady Carolina Duque Delgado |
+|[[ HU19 ]]| Consultar solicitudes de pago | S | Alta | Lady Carolina Duque Delgado |
+|[[ HU20 ]]| Visualizar trazabilidad de la solicitud | S | Media |Lady Carolina Duque Delgado|
+|[[ HU21 ]]| Generar reporte de solicitudes rechazadas | M | Media |Lady Carolina Duque Delgado |
+|[[ HU22 ]]| Consultar historial de acciones de la solicitud | M | Alta | Lady Carolina Duque Delgado |
+|[[ HU23 ]]| Notificar cambios de estado de la solicitud | M | Media | Lady Carolina Duque Delgado |
 
 
 PU= Talla de camisetas
